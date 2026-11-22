@@ -12,9 +12,9 @@ I used two files from the COVID-19 dataset on Kaggle:
 
 ## Data cleaning
 
-The data was already in good shape, so I kept the cleaning light and printed every change it made. I checked for blank text, bad dates and numbers, missing values and exact duplicates, and found none.
+The data was already in good shape, so I kept the cleaning simple. I checked for missing values, duplicate rows and negative totals, and found none. The Date column was changed to datetime.
 
-One row for Liechtenstein had more recoveries than confirmed cases. I filled it with the previous day's value and capped it so active cases could not go below zero. Negative daily values were left in because they are reporting corrections. No rows were removed.
+One row for Liechtenstein and one for Uganda had more deaths and recoveries than confirmed cases. I set their recoveries to confirmed minus deaths and recalculated active cases. Negative daily values were left in because they are reporting corrections. No rows were removed.
 
 ## What I looked at
 
