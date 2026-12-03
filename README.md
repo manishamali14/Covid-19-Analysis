@@ -67,21 +67,22 @@ I made line charts for cumulative cases, daily cases, the 7 day trend and daily 
 
 This project helped me practise cleaning real data and showed me that reported numbers are not always reliable, like the UK recoveries.
 
-## Recommendations for improvement
+## Recommendations
 
-1. **Compare countries by population.** Bigger countries naturally have more cases. Looking at cases and deaths per million people would give a fairer comparison.
+Based on the analysis, these are my recommendations:
 
-2. **Use a longer time period.** The data stops in July 2020, so it does not show the later waves or the effect of vaccines.
+1. Daily cases were still rising at the end of July, so prevention measures should not be relaxed yet.
+2. The Americas had the most cases and deaths, so testing and hospital support should be focused there, especially in the US and Brazil.
+3. Italy, France and Spain had high deaths compared with their cases, so it is worth studying what went wrong there to protect high risk groups in other countries.
+4. The death rate was falling while recoveries went up, so countries should share treatment methods that worked.
+5. Some countries reported recoveries in large batches or stopped reporting them, so reporting should follow one common standard to make data easier to compare.
 
-3. **Add testing data.** Countries that tested more found more cases. Adding testing numbers would help explain some of the differences between countries.
+## Further improvements
 
-4. **Be careful with recovery numbers.** Some countries, like the UK, stopped reporting recoveries. Recovery and active case numbers should be treated with caution for those countries.
-
-5. **Add a 7 day average for deaths too.** Daily deaths jump up and down a lot, so a smoothed line would make the trend easier to read.
-
-6. **Look at growth rates.** Working out how fast cases doubled in each country would show where the virus was spreading the fastest.
-
-7. **Make the charts interactive.** A library like Plotly would let people hover over a chart and see exact numbers for each day or country.
+1. Compare countries per million people.
+2. Use data after July 2020.
+3. Add testing data.
+4. Use Plotly for interactive charts.
 
 ## How to run
 
